@@ -1,12 +1,3 @@
----
-type: 01FleetingNotes
-title: Building A Neural Network from Scratch
-description: null
-tags: [AiEngineering]
-coverImage: null
----
-
-Reference: [Neural Network From Scratch](https://www.youtube.com/watch?v=A83BbHFoKb8)
 
 ## The Theory
 
