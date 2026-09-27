@@ -101,7 +101,7 @@ Now, each image in our training data $X$ is of the dimension (784 x 1) (assuming
 
     - This ensures that each output is a meaningful probability and can be directly compared to the true label to calculate the loss.
 
-    - Say $Y = \begin{bmatrix} y_1 \\ y_2 \\ \vdots \\ y_n \end{bmatrix}$, then $\large Softmax \ (Y) = \begin{bmatrix} \frac{e^{y_1}}{\sum e^{y_i}} \\ \frac{e^{y_2}}{\sum e^{y_i}} \\ \vdots \\ \frac{e^{y_n}}{\sum e^{y_i}} \end{bmatrix}$
+    - Say $$Y = \begin{bmatrix} y_1 \\ y_2 \\ \vdots \\ y_n \end{bmatrix}$$, then $\large Softmax \ (Y) = \begin{bmatrix} \frac{e^{y_1}}{\sum e^{y_i}} \\ \frac{e^{y_2}}{\sum e^{y_i}} \\ \vdots \\ \frac{e^{y_n}}{\sum e^{y_i}} \end{bmatrix}$
 
     - Reference: Page 198 of Deep Learning (Goodfellow, Bengio, Courville):
 
